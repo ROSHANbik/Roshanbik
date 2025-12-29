@@ -1,6 +1,6 @@
 <img src="https://user-images.githubusercontent.com/70682152/196581060-0e3cc3d2-93e3-4108-82ea-920de5bcece4.gif"
      alt="MasterHead"
-     style="width:100%; height:400px; object-fit:cover;" />
+     style="width:900%; height:300px; object-fit:cover;" />
 
 <h1 align="center">Hi 👋, I'm Bik roshan</h1>
 <h3 align="center">A passionate data Analysit and Scientist from India</h3>
